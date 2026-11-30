@@ -18,20 +18,31 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 **Automated Notifications:** SMS/Email/Notication alerts reminding students when to head to a stop.
 
 # Tech Stack & Structure
-**Language:** Java
+**Language:**
+
+- Java
+
 **Libraries:**
-    java.util.Scanner
-    java.io.BufferedReader
-    java.time.LocalTime
-    java.util.ArrayList
+
+- java.util.Scanner
+- java.io.BufferedReader
+- java.time.LocalTime
+- java.util.ArrayList
+
 **Data Storage:** Local CSV file imported from FlexiGo data (could be mock schedule)
 
-# Comment Details
-**So far:**
+# Project Progress
+**So far...:**
 
 1. Took information from FlexiGo routes for November 23, 2026. Used AI to collect information from screenshots of FlexiGo schedules and put it in a table. Then I pushed it into the data folder.
 2. Added functions in FlexiGoService.java to read the list of data with BuffedReader, find the soonest upcoming shuttle for a stop, calculate wait time, and recommend "Take Shuttle" if the wait time is under 10 min OR Request On-Demand Ride/walk if over 10 min &/or no stops left.
+3. Added ShuttleEntry.java to store each shuttle's route, stop, departure time, and distance so that it can be read and accessed easily by other files.
+4. Made Main.java work as well as added input validation for stop names and 24-hour times to finish the MVP.
+5. Created a separate branch to add a walking-time converter (20 min/mile) so the program warns users if a stop is too far to reach on foot before the shuttle leaves.
+6. Merged branch into main.
 
+## How to Compile and Run
+From the root of the repository:
 
 # Folder Structure
 ```text
