@@ -26,6 +26,11 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
     java.util.ArrayList
 **Data Storage:** Local CSV file imported from FlexiGo data (could be mock schedule)
 
+# Comment Details
+**So far:** 
+    Took information from FlexiGo routes for November 23, 2026. Used AI to collect information from screenshots of FlexiGo schedules and put it in a table. Then I pushed it into the data folder.
+
+
 # Folder Structure
 ```text
 CS193FinalProject/
