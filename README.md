@@ -16,6 +16,7 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 **Graphic UI:** A desktop UI
 **Live Transit API Integration:** Connecting to real-time GPS from busses to track shuttle locations.
 **Automated Notifications:** SMS/Email/Notication alerts reminding students when to head to a stop.
+**Live Scheduling:** Being able to connect Flexigo scheduling data to consistently update this so that data is always up-to-date.
 
 # Tech Stack & Structure
 **Language:**
