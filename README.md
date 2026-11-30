@@ -28,8 +28,8 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 
 # Comment Details
 # **So far:**
-    1. Took information from FlexiGo routes for November 23, 2026. Used AI to collect information from screenshots of FlexiGo schedules and put it in a table. Then I pushed it into the data folder.
-    2. Added functions in FlexiGoService.java to read the list of data with BuffedReader, find the soonest upcoming shuttle for a stop, calculate wait time, and recommend "Take Shuttle" if the wait time is under 10 min OR Request On-Demand Ride/walk if over 10 min &/or no stops left.
+    1. [] Took information from FlexiGo routes for November 23, 2026. Used AI to collect information from screenshots of FlexiGo schedules and put it in a table. Then I pushed it into the data folder.
+    2. [] Added functions in FlexiGoService.java to read the list of data with BuffedReader, find the soonest upcoming shuttle for a stop, calculate wait time, and recommend "Take Shuttle" if the wait time is under 10 min OR Request On-Demand Ride/walk if over 10 min &/or no stops left.
 
 
 # Folder Structure
