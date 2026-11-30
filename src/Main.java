@@ -6,12 +6,12 @@ public class Main {
     public static void main(String[] args) {
         FlexiGoService service = new FlexiGoService();
         if (!service.loadSchedules("data/flexigo_routes.csv")) {
-            System.out.println("Error: Could not load data/flexigo_routes.csv");
+            System.out.println("Error: Could not load data");
             return;
         }
 
         Scanner scanner = new Scanner(System.in);
-        System.out.println("=== Purdue FlexiGo Shuttle Advisor ===");
+        System.out.println("==== Purdue FlexiGo Shuttle Advisor ====");
         System.out.println("Available stops:");
         ArrayList<String> stops = service.getAvailableStops();
         for (int i = 0; i < stops.size(); i++) {
@@ -25,25 +25,25 @@ public class Main {
                 break;
             }
             if (stop.isEmpty()) {
-                System.out.println("Stop name cannot be empty.");
+                System.out.println("Stop Name cannot be empty.");
                 continue;
             }
 
-            System.out.print("Enter current time (HH:MM, e.g. 08:05): ");
+            System.out.print("Enter current time (24-Hour, HH:MM, e.g. 08:05): ");
             String timeInput = scanner.nextLine().trim();
             LocalTime currentTime;
+
             try {
                 currentTime = LocalTime.parse(timeInput);
             } catch (Exception e) {
-                // Catch bad time formating so no crash of the app.
+                // Catch bad time formatting so invalid input does not crash the app.
                 System.out.println("Invalid time format. Use HH:MM (24-hour, e.g. 03:45).");
                 continue;
             }
-
             System.out.println(service.getRecommendation(stop, currentTime));
         }
 
         scanner.close();
-        System.out.println("Goodbye!");
+        System.out.println("Goodbye and thanks for using FlexiGoService!");
     }
 }

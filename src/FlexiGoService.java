@@ -6,18 +6,18 @@ import java.util.ArrayList;
 
 public class FlexiGoService {
     private ArrayList<ShuttleEntry> entries;
+
     public FlexiGoService() {
         entries = new ArrayList<ShuttleEntry>();
     }
 
-    public boolean loadSchedules(String filePath) { 
-        //got some help making this as I am not full confident in my error reading functions
+    public boolean loadSchedules(String filePath) {
         entries.clear();
         try {
             BufferedReader reader = new BufferedReader(new FileReader(filePath));
             String line = reader.readLine();
             while ((line = reader.readLine()) != null) {
-                readLine(line);
+                parseLine(line);
             }
             reader.close();
             return true;
@@ -26,36 +26,36 @@ public class FlexiGoService {
         }
     }
 
-    private void readLine(String line) {
+    private void parseLine(String line) {
         String[] parts = line.split(",");
         if (parts.length < 4) {
             return;
         }
         try {
-            String routeName = parts[0].trim();
+            String route = parts[0].trim();
             String stop = parts[1].trim();
             LocalTime time = LocalTime.parse(parts[2].trim());
             double distance = Double.parseDouble(parts[3].trim());
-            entries.add(new ShuttleEntry(routeName, stop, time, distance));
+            entries.add(new ShuttleEntry(route, stop, time, distance));
         } catch (Exception e) {
-            // Skip broken rows so file does not crash the program.
+            // Skip bad rows so one broken line in the CSV does not crash the program.
         }
     }
 
     public ShuttleEntry findNextShuttle(String stopName, LocalTime currentTime) {
-        ShuttleEntry bestRide = null;
+        ShuttleEntry best = null;
         for (int i = 0; i < entries.size(); i++) {
             ShuttleEntry entry = entries.get(i);
             if (entry.getStopName().equalsIgnoreCase(stopName)) {
                 if (!entry.getDepartureTime().isBefore(currentTime)) {
-                    if (bestRide == null || entry.getDepartureTime().isBefore(bestRide.getDepartureTime())) {
-                        bestRide = entry;
+                    if (best == null || entry.getDepartureTime().isBefore(best.getDepartureTime())) {
+                        best = entry;
                     }
                 }
             }
         }
-        return bestRide;
-    } //scans through every row & returns the soonest upcoming shuttle for the stop you asked for.
+        return best;
+    }
 
     public int getWaitMinutes(LocalTime currentTime, LocalTime departureTime) {
         int currentTotal = currentTime.getHour() * 60 + currentTime.getMinute();
@@ -70,25 +70,31 @@ public class FlexiGoService {
                 + ". Recommendation: Request an On-Demand FlexiGo ride.";
         }
         int waitMin = getWaitMinutes(currentTime, next.getDepartureTime());
+        int walkMin = (int) (next.getDistanceMiles() * 20);
         String info = "Next shuttle: " + next.getRouteName()
             + " at " + next.getDepartureTime()
-            + " (" + next.getStopName() + ", " + next.getDistanceMiles() + " mils)"
+            + " (" + next.getStopName() + ", " + walkMin + " min walk)"
             + " | Wait: " + waitMin + " min. ";
+
+        // If walking takes longer than the wait, the student will miss the shuttle.
+        if (waitMin < walkMin) {
+            return info + "Recommendation: Too far to walk in time. Request an On-Demand ride.";
+        }
+        // Under 10 minutes is faster than waiting for an on-demand ride.
         if (waitMin < 10) {
             return info + "Recommendation: Take the scheduled shuttle.";
         }
-        
-        return info + "Recommendation: Request an On-Demand FlexiGo ride or find other means of transportation.";
+        return info + "Recommendation: Request an On-Demand FlexiGo ride.";
     }
 
-    public void printAvailableStops() { //just for ease of use for the TA to find stops.
-        ArrayList<String> printedLines = new ArrayList<String>();
+    public ArrayList<String> getAvailableStops() {
+        ArrayList<String> stops = new ArrayList<String>();
         for (int i = 0; i < entries.size(); i++) {
             String stop = entries.get(i).getStopName();
-            if (!printedLines.contains(stop)) {
-                System.out.println("- " + stop);
-                printedLines.add(stop);
+            if (!stops.contains(stop)) {
+                stops.add(stop);
             }
         }
+        return stops;
     }
 }
