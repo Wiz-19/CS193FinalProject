@@ -43,6 +43,6 @@ public class Main {
         }
 
         scanner.close();
-        System.out.println("Goodbye and thanks for using FlexiGoService!");
+        System.out.println("Goodbye and thanks for using FlexiGo Shuttle Advisor!");
     }
 }
