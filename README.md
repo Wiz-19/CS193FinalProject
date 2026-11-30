@@ -49,7 +49,7 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 From the root of the repository:
 
 ## Youtube Video Walkthrough:
-https://www.youtube.com/channel/UCXPYSjl-RaRmHyYqJXv1Qiw
+[https://www.youtube.com/channel/UCXPYSjl-RaRmHyYqJXv1Qiw](https://youtu.be/zDocJ1CMe5w)
 
 # Folder Structure
 ```text
