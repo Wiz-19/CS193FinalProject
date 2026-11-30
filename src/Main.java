@@ -9,7 +9,7 @@ public class Main {
             System.out.println("Error: Could not load data");
             return;
         }
-
+        
         Scanner scanner = new Scanner(System.in);
         System.out.println("==== Purdue FlexiGo Shuttle Advisor ====");
         System.out.println("Available stops:");
@@ -17,11 +17,10 @@ public class Main {
         for (int i = 0; i < stops.size(); i++) {
             System.out.println("- " + stops.get(i));
         }
-
         while (true) {
             System.out.print("\nEnter stop name (or 'quit' to exit): ");
             String stop = scanner.nextLine().trim();
-            if (stop.equalsIgnoreCase("quit")) {
+            if (stop.equalsIgnoreCase("quit")) {//fix Ignore case if no work
                 break;
             }
             if (stop.isEmpty()) {
@@ -32,7 +31,11 @@ public class Main {
             System.out.print("Enter current time (24-Hour, HH:MM, e.g. 08:05): ");
             String timeInput = scanner.nextLine().trim();
             LocalTime currentTime;
+<<<<<<< HEAD
 
+=======
+            
+>>>>>>> 8d4a9fa7511cb6a22ae1db507158b9d62380541b
             try {
                 currentTime = LocalTime.parse(timeInput);
             } catch (Exception e) {
