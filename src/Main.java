@@ -31,7 +31,11 @@ public class Main {
             System.out.print("Enter current time (24-Hour, HH:MM, e.g. 08:05): ");
             String timeInput = scanner.nextLine().trim();
             LocalTime currentTime;
+<<<<<<< HEAD
 
+=======
+            
+>>>>>>> 8d4a9fa7511cb6a22ae1db507158b9d62380541b
             try {
                 currentTime = LocalTime.parse(timeInput);
             } catch (Exception e) {
