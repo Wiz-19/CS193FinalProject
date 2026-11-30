@@ -1,1 +1,82 @@
-
+routeName,stopName,departureTime,distanceMiles
+LAF-501,Electrical Engineering,07:32,1.00
+LAF-501,PMU,07:35,0.95
+LAF-501,Daniels and Russell,07:37,0.55
+LAF-501,Daniels and MacArthur,07:39,0.25
+LAF-501,McCutcheon,07:41,0.10
+LAF-501,Hillenbrand,07:43,0.15
+LAF-501,CoRec,07:46,0.45
+LAF-501,Ford Dining,07:49,0.75
+LAF-501,Armstrong,07:49,0.95
+LAF-501,Electrical Engineering,08:32,1.00
+LAF-501,PMU,08:35,0.95
+LAF-501,Daniels and Russell,08:37,0.55
+LAF-501,Daniels and MacArthur,08:39,0.25
+LAF-501,McCutcheon,08:41,0.10
+LAF-501,Hillenbrand,08:43,0.15
+LAF-501,CoRec,08:46,0.45
+LAF-501,Ford Dining,08:49,0.75
+LAF-501,Armstrong,08:49,0.95
+LAF-501,Electrical Engineering,09:32,1.00
+LAF-501,PMU,09:35,0.95
+LAF-501,Daniels and Russell,09:37,0.55
+LAF-501,Daniels and MacArthur,09:39,0.25
+LAF-501,McCutcheon,09:41,0.10
+LAF-501,Hillenbrand,09:43,0.15
+LAF-501,CoRec,09:46,0.45
+LAF-501,Ford Dining,09:49,0.75
+LAF-501,Armstrong,09:49,0.95
+LAF-502,McCutcheon,07:00,0.10
+LAF-502,Hillenbrand,07:02,0.15
+LAF-502,CoRec,07:05,0.45
+LAF-502,Ford Dining,07:08,0.75
+LAF-502,Armstrong,07:09,0.95
+LAF-502,Electrical Engineering,07:11,1.00
+LAF-502,PMU,07:14,0.95
+LAF-502,Daniels and Russell,07:16,0.55
+LAF-502,Daniels and MacArthur,07:18,0.25
+LAF-502,McCutcheon,08:00,0.10
+LAF-502,Hillenbrand,08:02,0.15
+LAF-502,CoRec,08:05,0.45
+LAF-502,Ford Dining,08:08,0.75
+LAF-502,Armstrong,08:09,0.95
+LAF-502,Electrical Engineering,08:11,1.00
+LAF-502,PMU,08:14,0.95
+LAF-502,Daniels and Russell,08:16,0.55
+LAF-502,Daniels and MacArthur,08:18,0.25
+LAF-502,McCutcheon,09:00,0.10
+LAF-502,Hillenbrand,09:02,0.15
+LAF-502,CoRec,09:05,0.45
+LAF-502,Ford Dining,09:08,0.75
+LAF-502,Armstrong,09:09,0.95
+LAF-502,Electrical Engineering,09:11,1.00
+LAF-502,PMU,09:14,0.95
+LAF-502,Daniels and Russell,09:16,0.55
+LAF-502,Daniels and MacArthur,09:18,0.25
+LAF-503,Daniels and Russell,07:02,0.55
+LAF-503,Daniels and MacArthur,07:04,0.25
+LAF-503,McCutcheon,07:06,0.10
+LAF-503,Hillenbrand,07:08,0.15
+LAF-503,CoRec,07:11,0.45
+LAF-503,Ford Dining,07:14,0.75
+LAF-503,Armstrong,07:15,0.95
+LAF-503,Electrical Engineering,07:17,1.00
+LAF-503,PMU,07:19,0.95
+LAF-503,Daniels and Russell,08:02,0.55
+LAF-503,Daniels and MacArthur,08:04,0.25
+LAF-503,McCutcheon,08:06,0.10
+LAF-503,Hillenbrand,08:08,0.15
+LAF-503,CoRec,08:11,0.45
+LAF-503,Ford Dining,08:14,0.75
+LAF-503,Armstrong,08:15,0.95
+LAF-503,Electrical Engineering,08:17,1.00
+LAF-503,PMU,08:19,0.95
+LAF-503,Daniels and Russell,09:02,0.55
+LAF-503,Daniels and MacArthur,09:04,0.25
+LAF-503,McCutcheon,09:06,0.10
+LAF-503,Hillenbrand,09:08,0.15
+LAF-503,CoRec,09:11,0.45
+LAF-503,Ford Dining,09:14,0.75
+LAF-503,Armstrong,09:15,0.95
+LAF-503,Electrical Engineering,09:17,1.00
+LAF-503,PMU,09:19,0.95 #took information from flexigo routes for November 23, 2026
