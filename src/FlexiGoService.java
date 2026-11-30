@@ -38,7 +38,7 @@ public class FlexiGoService {
             double distance = Double.parseDouble(parts[3].trim());
             entries.add(new ShuttleEntry(route, stop, time, distance));
         } catch (Exception e) {
-            // Skip bad rows so one broken line in the CSV does not crash the program.
+            // Skip bad rows so one broken line does not crash the program.
         }
     }
 
