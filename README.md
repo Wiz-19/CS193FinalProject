@@ -13,6 +13,7 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 **Formatted Output:** Displays clear upcoming ride times and trip estimates in the terminal as formatted strings.
 
 # Future Plans
+
 **Graphic UI:** A desktop UI
 **Live Transit API Integration:** Connecting to real-time GPS from busses to track shuttle locations.
 **Automated Notifications:** SMS/Email/Notication alerts reminding students when to head to a stop.
