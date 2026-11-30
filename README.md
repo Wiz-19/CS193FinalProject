@@ -48,6 +48,9 @@ Purdue's campus shuttle app, "FlexiGo," often makes students manually check sche
 ## How to Compile and Run
 From the root of the repository:
 
+## Youtube Video Walkthrough:
+https://www.youtube.com/channel/UCXPYSjl-RaRmHyYqJXv1Qiw
+
 # Folder Structure
 ```text
 CS193FinalProject/
